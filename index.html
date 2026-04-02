@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nilesh Salodkar — Senior UI Developer</title>
+  <meta name="description" content="Portfolio of Nilesh Salodkar — Senior UI Developer with 10+ years of experience in Angular, Ionic, and modern CSS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a href="#home" class="nav-logo">
+      <svg width="32" height="32" viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg" style="border-radius:9px;flex-shrink:0;">
+        <defs>
+          <linearGradient id="nav-lg-light" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#5b6af0"/>
+            <stop offset="100%" stop-color="#e85b8a"/>
+          </linearGradient>
+          <linearGradient id="nav-lg-dark" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#7b8df8"/>
+            <stop offset="100%" stop-color="#f472b6"/>
+          </linearGradient>
+        </defs>
+        <rect width="54" height="54" rx="14" class="logo-rect"/>
+        <text x="27" y="29" text-anchor="middle" dominant-baseline="central"
+          font-family="Georgia,serif" font-size="22" font-weight="700" class="logo-letters">NS</text>
+        <rect x="10" y="42" width="34" height="2" rx="1" fill="white" opacity="0.35" class="logo-bar"/>
+      </svg>
+      <span>NS.</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+        <div class="toggle-icon">
+          <span class="sun">☀️</span>
+          <span class="moon">🌙</span>
+        </div>
+      </button>
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available for new projects
+        </div>
+        <h1>Hi, I'm <span class="accent">Nilesh</span><br/>Salodkar</h1>
+        <p class="hero-role">Senior UI Developer</p>
+        <p>
+          10+ years crafting pixel-perfect, responsive web &amp; mobile interfaces
+          with Angular, Ionic, and modern CSS. Based in Pune, India.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span> <span>→</span>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <span>Get In Touch</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-wrap">
+          <div class="avatar-ring"></div>
+          <div class="avatar-inner">
+            <!--
+              To add your profile photo:
+              1. Put your photo in assets/images/ folder (e.g., profile.jpg)
+              2. Replace the emoji below with:
+                 <img src="assets/images/profile.jpg" alt="Nilesh Salodkar" />
+            -->
+            <span><img src="assets/images/profile-1_1.png" alt="Nilesh Salodkar" /></span>
+          </div>
+          <div class="avatar-float float-1">10+ Yrs Exp</div>
+          <div class="avatar-float float-2">Pune, India 🇮🇳</div>
+          <div class="avatar-float float-3">Angular &amp; Ionic</div>
+          <div class="avatar-float float-4">UI &amp; UX</div>
+          <div class="avatar-float float-5">Figma to Code</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Who I Am</span>
+        <h2>About Me</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="about-grid">
+        <div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-num">10+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">4+</div>
+              <div class="stat-label">Key Projects</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2</div>
+              <div class="stat-label">Companies</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">∞</div>
+              <div class="stat-label">Pixels Perfected</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3>Results-Driven UI Developer</h3>
+          <p>
+            I'm a Senior UI Developer specialising in crafting pixel-perfect, accessible UI
+            layers within Angular and Ionic projects — focusing on templates, component markup,
+            and styling rather than application logic.
+          </p>
+          <p>
+            Expert in Bootstrap 5+, Tailwind CSS, Angular Material, and SCSS.
+            Proficient in Figma design workflows and Figma MCP Server setup. Skilled in CSS
+            architecture using Flexbox, CSS Grid, and BEM methodology.
+          </p>
+          <p>
+            Proven track record delivering polished enterprise dashboards and hybrid mobile app
+            UIs through close collaboration with product and engineering teams.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <div class="meta-icon">📍</div>
+              <span>Pune, India</span>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon">📧</div>
+              <span>n.salodkar@gmail.com</span>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon">📱</div>
+              <span>+91 8308779800</span>
+            </div>
+            <div class="meta-item">
+              <div class="meta-icon">🔗</div>
+              <a href="https://www.linkedin.com/in/nilesh-salodkar-33073319/" target="_blank" rel="noopener">
+                linkedin.com/in/nilesh-salodkar-33073319
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I Know</span>
+        <h2>Technical Skills</h2>
+        <p>A comprehensive set of modern frontend technologies and tools.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-card-icon">💻</div>
+          <h4>Languages &amp; Markup</h4>
+          <div class="skill-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">SCSS</span>
+            <span class="tag">TypeScript</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon">⚙️</div>
+          <h4>Frameworks &amp; Libraries</h4>
+          <div class="skill-tags">
+            <span class="tag">Angular 7–20+</span>
+            <span class="tag">Ionic 4–7+</span>
+            <span class="tag">Bootstrap 5+</span>
+            <span class="tag">Angular Material</span>
+            <span class="tag">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon">🎨</div>
+          <h4>UI/UX &amp; Design</h4>
+          <div class="skill-tags">
+            <span class="tag alt">Figma</span>
+            <span class="tag alt">Figma MCP Server</span>
+            <span class="tag alt">Adobe Photoshop</span>
+            <span class="tag alt">Wireframing</span>
+            <span class="tag alt">Pixel-perfect UI</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon">📐</div>
+          <h4>CSS Architecture</h4>
+          <div class="skill-tags">
+            <span class="tag green">Flexbox</span>
+            <span class="tag green">CSS Grid</span>
+            <span class="tag green">BEM</span>
+            <span class="tag green">Responsive Design</span>
+            <span class="tag green">Cross-browser</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon">🛠️</div>
+          <h4>Tools &amp; Workflow</h4>
+          <div class="skill-tags">
+            <span class="tag">Git</span>
+            <span class="tag">Code Reviews</span>
+            <span class="tag">Component-driven</span>
+            <span class="tag">SCSS Modularization</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon">🚀</div>
+          <h4>Performance &amp; A11y</h4>
+          <div class="skill-tags">
+            <span class="tag alt">Web Performance</span>
+            <span class="tag alt">WCAG Accessibility</span>
+            <span class="tag alt">Progressive Enhancement</span>
+            <span class="tag alt">PWA / Offline</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Where I've Worked</span>
+        <h2>Professional Experience</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>UI Developer (Lead)</h3>
+              <span class="timeline-period">Nov 2019 – Present</span>
+            </div>
+            <p class="timeline-company">Viotal Works Private Limited, Pune</p>
+            <ul>
+              <li>Design and deliver responsive UI screens for web dashboards and hybrid mobile apps built on Angular 14–20+ and Ionic 5–7+, owning the HTML, CSS/SCSS, and Angular template layer.</li>
+              <li>Translate wireframes and Figma designs into pixel-perfect HTML5/CSS3/SCSS templates and Angular component markup; hand off to Angular developers for logic integration.</li>
+              <li>Structure UI stylesheets using Flexbox, Grid, BEM naming, and SCSS modularization for clean, maintainable UI codebases.</li>
+              <li>Apply Bootstrap 5+ and Angular Material components to build accessible, cross-browser responsive layouts.</li>
+              <li>Set up and manage Figma MCP Server workflows to streamline design-to-development handoff.</li>
+              <li>Review UI markup and guide junior developers on HTML/CSS best practices and component styling standards.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>UI Developer (Consultant)</h3>
+              <span class="timeline-period">May 2011 – Oct 2019</span>
+            </div>
+            <p class="timeline-company">TalentServ Pvt. Ltd., Pune</p>
+            <ul>
+              <li>Designed and developed HTML5 websites from competitive market analysis and client requirements.</li>
+              <li>Converted wireframes into production-ready HTML5/CSS3/SCSS templates for PHP and Java platforms.</li>
+              <li>Applied progressive enhancement and responsive techniques ensuring performance across all browsers and mobile devices.</li>
+              <li>Implemented CSS Grid layouts with Bootstrap for consistent UI across device breakpoints.</li>
+              <li>Developed and delivered enterprise-class web application UIs and mobile web interfaces.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I've Work on</span>
+        <h2>Key Projects</h2>
+        <p>A selection of projects showcasing my UI development expertise.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="projects-carousel">
+        <button class="carousel-nav prev" aria-label="Previous project">‹</button>
+        <div class="projects-grid">
+
+        <!-- PROJECT 1: Astute -->
+        <div class="project-card">
+          <div class="project-body">
+            <h3>Astute Mobile App &amp; Dashboard</h3>
+            <p class="project-period">Feb 2023 – Mar 2026 · Angular 20+, Ionic 7+</p>
+            <p>
+              Designed all UI screens for mobile app and web dashboard. Created HTML/SCSS templates
+              and Angular component markup for address verification, collections, and back-office
+              workflows. Designed data visualizations and responsive layouts.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Angular 20+</span>
+              <span class="tag">Ionic 7+</span>
+              <span class="tag alt">Figma</span>
+              <span class="tag green">SCSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 2: ADOR -->
+        <div class="project-card">
+          <div class="project-body">
+            <h3>ADOR Welding App &amp; Dashboard</h3>
+            <p class="project-period">May 2025 – Jun 2026</p>
+            <p>
+              Designed tablet-first touch-optimized UI for shop-floor welding operations management.
+              Created supervisor dashboard views for job status, quality metrics, and operator logs.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Angular</span>
+              <span class="tag">Ionic</span>
+              <span class="tag alt">Tablet UI</span>
+              <span class="tag green">Dashboard</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 3: Sales Funnel -->
+        <div class="project-card">
+          <div class="project-body">
+            <h3>Sales Funnel Management System</h3>
+            <p class="project-period">Dec 2024 – Mar 2026 · Angular 20+, Ionic 7+</p>
+            <p>
+              Designed Web and Mobile UI for sales pipeline, prospect tracking,
+              and reporting dashboards to streamline the entire sales workflow.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Angular 20+</span>
+              <span class="tag">Ionic 7+</span>
+              <span class="tag alt">Sales UI</span>
+              <span class="tag green">Reporting</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 4: Healthcare -->
+        <div class="project-card">
+          <div class="project-body">
+            <h3>Healthcare Monitoring System</h3>
+            <p class="project-period">Dec 2019 – Aug 2020 · Angular 7+, Ionic 5+</p>
+            <p>
+              Designed Web and Mobile UI to visualize daily health metrics (BP, heart rate, weight)
+              and an SOS notification system for real-time patient monitoring.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Angular 7+</span>
+              <span class="tag">Ionic 5+</span>
+              <span class="tag alt">Healthcare</span>
+              <span class="tag green">Data Viz</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 5: BlindSpotFinder -->
+        <div class="project-card">
+          <div class="project-body">
+            <h3>Blind Spot Finder</h3>
+            <p class="project-period">Mar 2025 – Mar 2025 · Angular 20+</p>
+            <p>
+              Designed a web UI to visualize the Blind Spot Finder, a prototype project for our client that collects bank customers’ personal details, 
+              contact information, income details, loan data, bank account details, and supporting documents.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Angular 20+</span>
+              <span class="tag alt">Banking</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 6: Faurecia -->
+        <div class="project-card">
+          <div class="project-body">
+            <h3>Faurecia Ventimate</h3>
+            <p class="project-period">FEB 2023 – DEC 2023 · Ionic 4+</p>
+            <p>
+              Faurecia SeatCAST is a App design for the internal team as a pilot 
+              project. Using this app, User can adjust and can save the driving seat 
+              position to his / her preferred position.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Ionic 4+</span>
+              <span class="tag alt">SEATCast</span>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-nav next" aria-label="Next project">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO GALLERY ===== -->
+  <section id="gallery" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I've Built</span>
+        <h2>Portfolio Gallery</h2>
+        <p>Explore recent UI and product screens from my project image collection.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="gallery-carousel">
+        <button class="carousel-nav prev" aria-label="Previous gallery image">‹</button>
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item" data-src="assets/images/project-images/web-screenshot/admin-theme.png" data-title="Admin Theme">
+            <img src="assets/images/project-images/web-screenshot/admin-theme.png" alt="Admin Theme" />
+          </button>
+        <button type="button" class="gallery-item" data-src="assets/images/project-images/mobile/health-care.png" data-title="Healthcare UI">
+          <img src="assets/images/project-images/mobile/health-care.png" alt="Healthcare UI" />
+        </button>
+        <button type="button" class="gallery-item" data-src="assets/images/project-images/mobile/health-care-1.png" data-title="Healthcare UI">
+          <img src="assets/images/project-images/mobile/health-care-1.png" alt="Healthcare UI" />
+        </button>
+        <button type="button" class="gallery-item" data-src="assets/images/project-images/mobile/Astute-lite.jpeg" data-title="Astute Lite">
+          <img src="assets/images/project-images/mobile/Astute-lite.jpeg" alt="Astute Lite" />
+        </button>
+        <button type="button" class="gallery-item" data-src="assets/images/project-images/mobile/timesheet-management.png" data-title="Timesheet Management">
+          <img src="assets/images/project-images/mobile/timesheet-management.png" alt="Timesheet Management" />
+        </button>
+        <button type="button" class="gallery-item" data-src="assets/images/project-images/mobile/tech-solution.png" data-title="Tech Solution" >
+          <img src="assets/images/project-images/mobile/tech-solution.png" alt="Tech Solution" />
+        </button>
+        <button type="button" class="gallery-item" data-src="assets/images/project-images/web-screenshot/client-works-1.png" data-title="Client Works 1">
+          <img src="assets/images/project-images/web-screenshot/client-works-1.png" alt="Client Works 1" />
+        </button>
+        <button type="button" class="gallery-item" data-src="assets/images/project-images/web-screenshot/client-works-2.png" data-title="Client Works 2">
+          <img src="assets/images/project-images/web-screenshot/client-works-2.png" alt="Client Works 2" />
+        </button>
+        <button type="button" class="gallery-item" data-src="assets/images/project-images/web-screenshot/web-services-1.png" data-title="Web Services">
+          <img src="assets/images/project-images/web-screenshot/web-services-1.png" alt="Web Services" />
+        </button>
+      </div>
+      <button class="carousel-nav next" aria-label="Next gallery image">›</button>
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="galleryModal" aria-hidden="true">
+    <div class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h4 class="modal-title" id="galleryModalCaption"></h4>
+          <button type="button" class="modal-close" aria-label="Close image view">×</button>
+        </div>
+        <div class="modal-body">
+            <img src="" alt="Gallery preview" id="galleryModalImage" />
+        </div>
+        <div class="modal-footer">
+            <p class="modal-caption" id="galleryModalCaption"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Academic Background</span>
+        <h2>Education</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-body">
+          <h3>Bachelor of Computer Science (BCS)</h3>
+          <p>Khandelwal College, Akola</p>
+          <p>Sant Gadgebaba Amravati University</p>
+          <p class="period">2004 – 2007</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Let's Connect</span>
+        <h2>Get In Touch</h2>
+        <p>Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:n.salodkar@gmail.com">
+          <div class="icon">📧</div>
+          <h4>Email</h4>
+          <p>n.salodkar@gmail.com</p>
+        </a>
+        <a class="contact-card" href="tel:+918308779800">
+          <div class="icon">📱</div>
+          <h4>Phone</h4>
+          <p>+91 8308779800</p>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/nilesh-salodkar-33073319/" target="_blank" rel="noopener">
+          <div class="icon">🔗</div>
+          <h4>LinkedIn</h4>
+          <p>View Profile →</p>
+        </a>
+        <div class="contact-card">
+          <div class="icon">📍</div>
+          <h4>Location</h4>
+          <p>Pune, India</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>Designed &amp; Built by <span>Nilesh Salodkar</span> · Senior UI Developer · Pune, India</p>
+  </footer>
+
+  <!-- ===== SCRIPT ===== -->
+  <script>
+    // Theme Toggle
+    const toggleBtn = document.getElementById('themeToggle');
+    const html = document.documentElement;
+
+    // Load saved preference
+    const saved = localStorage.getItem('theme') || 'light';
+    html.setAttribute('data-theme', saved);
+
+    toggleBtn.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      const next = current === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    });
+
+    // Hamburger Menu
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Project Image Upload — live preview
+    document.querySelectorAll('input[type="file"][data-target]').forEach(input => {
+      input.addEventListener('change', function () {
+        const file = this.files[0];
+        if (!file) return;
+        const targetId = this.getAttribute('data-target');
+        const container = document.getElementById(targetId) || this.closest('.project-card').querySelector('.project-image');
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          container.innerHTML = `
+            <img src="${e.target.result}" alt="Project screenshot" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="project-overlay"><span>✅ Image Added</span></div>
+          `;
+        };
+        reader.readAsDataURL(file);
+      });
+    });
+
+    // Smooth active nav on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navAs = document.querySelectorAll('.nav-links a');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navAs.forEach(a => a.style.color = '');
+          const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+          if (active) active.style.color = 'var(--accent)';
+        }
+      });
+    }, { threshold: 0.4 });
+    sections.forEach(s => observer.observe(s));
+
+    const projectCarousel = document.querySelector('.projects-grid');
+    const projectPrev = document.querySelector('.carousel-nav.prev');
+    const projectNext = document.querySelector('.carousel-nav.next');
+
+    const scrollProjects = (direction) => {
+      if (!projectCarousel) return;
+      const card = projectCarousel.querySelector('.project-card');
+      const gap = 24;
+      const amount = card ? card.offsetWidth + gap : projectCarousel.clientWidth * 0.85;
+      projectCarousel.scrollBy({ left: direction * amount, behavior: 'smooth' });
+    };
+
+    projectPrev?.addEventListener('click', () => scrollProjects(-1));
+    projectNext?.addEventListener('click', () => scrollProjects(1));
+
+    const galleryCarousel = document.querySelector('.gallery-grid');
+    const galleryPrev = document.querySelector('.gallery-carousel .carousel-nav.prev');
+    const galleryNext = document.querySelector('.gallery-carousel .carousel-nav.next');
+
+    const scrollGallery = (direction) => {
+      if (!galleryCarousel) return;
+      const item = galleryCarousel.querySelector('.gallery-item');
+      const gap = 24;
+      const amount = item ? item.offsetWidth + gap : galleryCarousel.clientWidth * 0.85;
+      galleryCarousel.scrollBy({ left: direction * amount, behavior: 'smooth' });
+    };
+
+    galleryPrev?.addEventListener('click', () => scrollGallery(-1));
+    galleryNext?.addEventListener('click', () => scrollGallery(1));
+
+    // Gallery modal preview
+    const galleryModal = document.getElementById('galleryModal');
+    const galleryModalImage = document.getElementById('galleryModalImage');
+    const galleryModalCaption = document.getElementById('galleryModalCaption');
+    const galleryCloseBtn = document.querySelector('.modal-close');
+
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const src = item.dataset.src;
+        const title = item.dataset.title || '';
+        galleryModalImage.src = src;
+        galleryModalImage.alt = title;
+        galleryModalCaption.textContent = title;
+        galleryModal.classList.add('active');
+        galleryModal.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    const closeGalleryModal = () => {
+      galleryModal.classList.remove('active');
+      galleryModal.setAttribute('aria-hidden', 'true');
+      galleryModalImage.src = '';
+    };
+
+    galleryCloseBtn.addEventListener('click', closeGalleryModal);
+    galleryModal.addEventListener('click', (event) => {
+      if (event.target === galleryModal) {
+        closeGalleryModal();
+      }
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && galleryModal.classList.contains('active')) {
+        closeGalleryModal();
+      }
+    });
+  </script>
+
+</body>
+</html>
